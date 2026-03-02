@@ -1,0 +1,5 @@
+.venv/
+.adk
+.py[cod]
+__pycache__/
+my_agent_tmp*/
